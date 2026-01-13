@@ -1,0 +1,14 @@
+jd.md
+plan.md
+.env
+*.pyc
+__pycache__/
+*.log
+.venv/
+venv/
+env/
+.DS_Store
+*.swp
+*.swo
+config.ini
+secrets.json
